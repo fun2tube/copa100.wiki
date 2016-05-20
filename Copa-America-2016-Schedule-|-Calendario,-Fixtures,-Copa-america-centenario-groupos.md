@@ -1,6 +1,6 @@
 Welcome to the copa100 wiki!
 # [Copa America 2016 Schedule](http://www.copaamerica2016fixture.com) | Calendario, Fixtures, Copa america centenario groupos
-
+![copa america 2016](https://4.bp.blogspot.com/-mfHbkaLCPrY/Vz2pj8kqSWI/AAAAAAAAAOY/n2QifvC7MdgltxYfPfMl1Phm-YrWnt8zgCLcB/s320/Copa%2BAmerica%2BCentenario%2BFanHQ.jpg)
 Copa America Centenario FanHQ Venues and schedules announced in Pasadena
 Copa America Centenario Ecuador roster
 Copa America 2016 Chile Squad: Charles Aranguiz makes Copa America squad
